@@ -1,0 +1,50 @@
+/* About Page Cleanup */
+.about-page {
+  min-height: 100vh;
+  background: var(--bg-body);
+}
+
+.about-hero {
+  background: linear-gradient(135deg, var(--primary-dark), #134e4a);
+  padding: 80px 24px;
+  text-align: center;
+  color: white;
+}
+
+.about-content {
+  max-width: 1100px;
+  margin: -40px auto 60px;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.about-card {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+  border: 1px solid var(--gray-200);
+}
+
+.about-section {
+  max-width: 800px;
+  margin: 0 auto 80px;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.about-text-content h2 {
+  font-size: 32px;
+  margin-bottom: 24px;
+  color: var(--gray-900);
+}
+
+.footer {
+  text-align: center;
+  padding: 40px;
+  background: var(--gray-900);
+  color: var(--gray-400);
+}
